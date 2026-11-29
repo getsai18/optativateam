@@ -18,6 +18,7 @@ Los diagramas están en Mermaid y se ven directamente en GitHub.
 | [DESPLIEGUE.md](DESPLIEGUE.md) | Manual de despliegue paso a paso |
 | [openapi.yaml](openapi.yaml) | Especificación OpenAPI 3 de la API (importable en Postman o Swagger UI) |
 | [RUBRICA.md](RUBRICA.md) | Lineamientos y rúbrica de evaluación |
+| [GUIA_DE_ESTUDIO_COMPLETA.pdf](GUIA_DE_ESTUDIO_COMPLETA.pdf) | Guía de estudio integral: arquitectura, tablas, SP, AWS, seguridad, flujos y 35 preguntas de defensa |
 | [avance-1/](avance-1/) | Entrega del Avance 1 (histórico) |
 
 Stored Procedures y su relación con la rúbrica: [../database/README.md](../database/README.md).
